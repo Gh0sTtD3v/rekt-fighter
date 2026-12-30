@@ -1,0 +1,25 @@
+{
+  "name": "rekt-fighter",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "oncyber": {
+    "id": "rekt-fighter",
+    "site": "oncyber"
+  },
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "test": "node --test test/*.test.js",
+    "check": "oncyber check"
+  },
+  "dependencies": {
+    "@pixiv/three-vrm": "3.5.5",
+    "three": "0.180.0"
+  },
+  "devDependencies": {
+    "oncyber": "^0.3.0",
+    "playwright": "^1.66.1",
+    "vite": "^6.0.0"
+  }
+}

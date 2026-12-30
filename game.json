@@ -1,0 +1,320 @@
+{
+    "name": "Rekt Fighter",
+    "avatar": "vrm",
+    "listing": {
+        "tagline": "i didnt hear no bell",
+        "description": "A Pepe and crypto street fighter. Step in as your own avatar, land combos, throw candles, go to the moon and get back up. Fight whoever is in the Pit, one on one or in relays, or build a solo streak.",
+        "players": {
+            "min": 1,
+            "max": 8
+        },
+        "tags": [
+            "fighting",
+            "pepe",
+            "crypto",
+            "arcade",
+            "party"
+        ]
+    },
+    "page": {
+        "crowdLabel": "in the Pit"
+    },
+    "network": [
+        "cyber.mypinata.cloud"
+    ],
+    "format": "world",
+    "live": {
+        "entry": "src/game.js",
+        "shared": [
+            "three",
+            "three/webgpu",
+            "@pixiv/three-vrm"
+        ]
+    },
+    "devices": [
+        "desktop",
+        "phone",
+        "gamepad"
+    ],
+    "avatars": {
+        "others": "avatar",
+        "arrival": "pose",
+        "change": true
+    },
+    "arrival": {
+        "walkable": true
+    },
+    "locomotion": "lobby",
+    "departure": "matched",
+    "party": {
+        "sizes": [
+            1,
+            8
+        ],
+        "formats": [
+            {
+                "id": "versus",
+                "label": "Find a match",
+                "sizes": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8
+                ]
+            },
+            {
+                "id": "solo",
+                "label": "Win streak",
+                "sizes": [
+                    1,
+                    2,
+                    3,
+                    4,
+                    5,
+                    6,
+                    7,
+                    8
+                ]
+            }
+        ],
+        "solo": "solo",
+        "shared": "The Pit is one place for everyone at the link, with a party or alone. Whoever looks for a fight sits at the same table: two of them get a duel, three to eight a relay.",
+        "late": "Someone who arrives while a fight is on can watch it from ringside, or start the next one at once: three rings run side by side.",
+        "dropped": "The CPU plays their fighter and the bout goes on with the score kept. If they were running the bout another player takes it over. Back within twenty seconds, they get their fighter back.",
+        "extra": "A fight seats eight. A ninth gets the next of three rings, and anyone can watch a fight or play solo instead."
+    },
+    "keysCheck": {
+        "start": [
+            "KeyE"
+        ],
+        "ready": {
+            "screen": "arrival"
+        },
+        "move": "KeyW"
+    },
+    "results": {
+        "match": "autoplay&round=20",
+        "timeoutSeconds": 240
+    },
+    "saved": {
+        "best": {
+            "scope": "visitor",
+            "stateVersion": 1,
+            "maxBytes": 64,
+            "sample": {
+                "streak": 3
+            }
+        }
+    },
+    "runtime": {
+        "profile": "portable-v1",
+        "version": "1",
+        "platforms": [
+            "web"
+        ],
+        "entries": {
+            "web": "index.html",
+            "game": "src/game.js",
+            "scenario": "scenario.json"
+        },
+        "capabilities": [
+            "assets",
+            "audio",
+            "avatar",
+            "results",
+            "saved",
+            "travel"
+        ],
+        "assets": [
+            "look/night-city.hdr",
+            "look/surfaces.webp"
+        ],
+        "input": {
+            "up": {
+                "keyboard": [
+                    "KeyW",
+                    "ArrowUp"
+                ],
+                "touch": "stick-up",
+                "gamepad": [
+                    "left-stick-up",
+                    "dpad-up"
+                ]
+            },
+            "down": {
+                "keyboard": [
+                    "KeyS",
+                    "ArrowDown"
+                ],
+                "touch": "stick-down",
+                "gamepad": [
+                    "left-stick-down",
+                    "dpad-down"
+                ]
+            },
+            "turnLeft": {
+                "keyboard": [
+                    "ArrowLeft"
+                ]
+            },
+            "turnRight": {
+                "keyboard": [
+                    "ArrowRight"
+                ]
+            },
+            "left": {
+                "keyboard": [
+                    "KeyA"
+                ],
+                "touch": "stick-left",
+                "gamepad": [
+                    "left-stick-left",
+                    "dpad-left"
+                ]
+            },
+            "right": {
+                "keyboard": [
+                    "KeyD"
+                ],
+                "touch": "stick-right",
+                "gamepad": [
+                    "left-stick-right",
+                    "dpad-right"
+                ]
+            },
+            "hit": {
+                "keyboard": [
+                    "KeyJ",
+                    "KeyE"
+                ],
+                "touch": "button:Hit",
+                "gamepad": "button-x"
+            },
+            "kick": {
+                "keyboard": [
+                    "KeyK"
+                ],
+                "touch": "button:Kick",
+                "gamepad": "button-y"
+            },
+            "special": {
+                "keyboard": [
+                    "KeyL"
+                ],
+                "touch": "button:Throw",
+                "gamepad": "right-bumper"
+            },
+            "super": {
+                "keyboard": [
+                    "KeyI",
+                    "KeyU"
+                ],
+                "touch": "button:Moon",
+                "gamepad": "right-trigger"
+            },
+            "jump": {
+                "keyboard": [
+                    "Space"
+                ],
+                "touch": "button:Jump",
+                "gamepad": "button-a"
+            },
+            "run": {
+                "keyboard": [
+                    "ShiftLeft",
+                    "ShiftRight"
+                ],
+                "touch": "button:Run",
+                "gamepad": [
+                    "left-trigger",
+                    "left-stick-press"
+                ]
+            },
+            "back": {
+                "keyboard": [
+                    "Backspace"
+                ],
+                "gamepad": "button-b"
+            },
+            "lookX": {
+                "touch": "drag",
+                "gamepad": "right-stick-x"
+            },
+            "lookY": {
+                "touch": "drag",
+                "gamepad": "right-stick-y"
+            }
+        }
+    },
+    "credits": [
+        {
+            "title": "three.js",
+            "kind": "library",
+            "package": "three",
+            "author": "three.js authors",
+            "source": "https://github.com/mrdoob/three.js",
+            "license": "MIT",
+            "licenseFile": "licenses/three-MIT.txt"
+        },
+        {
+            "title": "three-vrm",
+            "kind": "library",
+            "package": "@pixiv/three-vrm",
+            "author": "pixiv Inc.",
+            "source": "https://github.com/pixiv/three-vrm",
+            "license": "MIT",
+            "licenseFile": "licenses/three-vrm-MIT.txt"
+        },
+        {
+            "title": "Basis Universal transcoder",
+            "kind": "library",
+            "files": [
+                "assets/basis_transcoder-*.js",
+                "assets/basis_transcoder-*.wasm"
+            ],
+            "author": "Binomial LLC",
+            "source": "https://github.com/BinomialLLC/basis_universal",
+            "license": "Apache-2.0",
+            "licenseFile": "licenses/basis-universal-Apache-2.0.txt",
+            "note": "The models kit's own build, with no code made at runtime (games/kits/models/transcoder); decodes compressed textures. Its NOTICE is licenses/basis-universal-NOTICE.txt."
+        },
+        {
+            "title": "Bangers",
+            "kind": "font",
+            "files": [
+                "assets/Bangers-*.woff2"
+            ],
+            "author": "The Bangers Project Authors",
+            "source": "https://github.com/googlefonts/bangers",
+            "license": "OFL-1.1",
+            "licenseFile": "licenses/Bangers-OFL-1.1.txt",
+            "note": "From Oncyber's UI kit (games/kits/ui/type/bangers)."
+        },
+        {
+            "title": "Shanghai Bund (HDRI)",
+            "kind": "texture",
+            "files": [
+                "look/night-city.hdr"
+            ],
+            "author": "Greg Zaal",
+            "source": "https://polyhaven.com/a/shanghai_bund",
+            "license": "CC0-1.0",
+            "note": "Made smaller; lights the scene and its reflections."
+        },
+        {
+            "title": "Leather, jersey, denim, metal, asphalt, concrete and wood surfaces",
+            "kind": "texture",
+            "files": [
+                "look/surfaces.webp"
+            ],
+            "author": "Rob Tuytel, Dimitrios Savva, Rico Cilliers, Dario Barresi, colormass",
+            "source": "https://polyhaven.com/textures",
+            "license": "CC0-1.0",
+            "note": "Normal and roughness maps of leather_white, leather_red_02, cotton_jersey, denim_fabric, metal_plate, asphalt_02, concrete_floor_worn_001 and dark_wood, made smaller and packed into one picture."
+        }
+    ]
+}

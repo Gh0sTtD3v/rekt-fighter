@@ -1,0 +1,35 @@
+{
+    "version": 1,
+    "query": "round=20",
+    "arrival": [
+        { "hold": "up", "ms": 900 },
+        { "press": "hit" },
+        { "until": { "screen": "menu" }, "timeoutMs": 10000 },
+        { "press": "down" },
+        { "wait": 150 },
+        { "press": "hit" },
+        { "until": { "screen": "match" }, "timeoutMs": 15000 }
+    ],
+    "play": [
+        {
+            "repeat": [
+                { "hold": "right", "ms": 500 },
+                { "press": "hit" },
+                { "wait": 150 },
+                { "press": "kick" },
+                { "wait": 250 },
+                { "press": "special" },
+                { "hold": "left", "ms": 350 },
+                { "press": "super" },
+                { "press": "jump" },
+                { "wait": 200 }
+            ],
+            "until": { "screen": "results" },
+            "timeoutMs": 300000
+        },
+        { "wait": 1200 },
+        { "press": "hit" },
+        { "until": { "screen": "arrival" }, "timeoutMs": 5000 }
+    ],
+    "leave": []
+}

@@ -1,0 +1,173 @@
+{
+    "version": 1,
+    "enter": {
+        "arrival": "lobby"
+    },
+    "steps": [
+        {
+            "type": "waitUntil",
+            "key": "standing",
+            "equals": true,
+            "maxFrames": 180
+        },
+        {
+            "type": "assert",
+            "key": "booted",
+            "equals": true
+        },
+        {
+            "type": "assert",
+            "key": "screen",
+            "equals": "arrival"
+        },
+        {
+            "type": "assert",
+            "key": "came",
+            "equals": "lobby"
+        },
+        {
+            "type": "assert",
+            "key": "hostArrival",
+            "equals": "lobby"
+        },
+        {
+            "type": "assert",
+            "key": "partySize",
+            "equals": 1
+        },
+        {
+            "type": "assert",
+            "key": "options",
+            "equals": "versus,solo"
+        },
+        {
+            "type": "action",
+            "action": "up"
+        },
+        {
+            "type": "wait",
+            "frames": 45
+        },
+        {
+            "type": "action",
+            "action": "up",
+            "value": 0
+        },
+        {
+            "type": "assert",
+            "key": "walked",
+            "equals": true
+        },
+        {
+            "type": "assert",
+            "key": "screen",
+            "equals": "arrival"
+        },
+        {
+            "type": "action",
+            "action": "hit"
+        },
+        {
+            "type": "wait",
+            "frames": 2
+        },
+        {
+            "type": "action",
+            "action": "hit",
+            "value": 0
+        },
+        {
+            "type": "assert",
+            "key": "screen",
+            "equals": "menu"
+        },
+        {
+            "type": "action",
+            "action": "down"
+        },
+        {
+            "type": "wait",
+            "frames": 2
+        },
+        {
+            "type": "action",
+            "action": "down",
+            "value": 0
+        },
+        {
+            "type": "wait",
+            "frames": 2
+        },
+        {
+            "type": "assert",
+            "key": "choice",
+            "equals": "solo"
+        },
+        {
+            "type": "action",
+            "action": "hit"
+        },
+        {
+            "type": "wait",
+            "frames": 2
+        },
+        {
+            "type": "action",
+            "action": "hit",
+            "value": 0
+        },
+        {
+            "type": "assert",
+            "key": "screen",
+            "equals": "match"
+        },
+        {
+            "type": "assert",
+            "key": "format",
+            "equals": "solo"
+        },
+        {
+            "type": "waitUntil",
+            "key": "fighting",
+            "equals": true,
+            "maxFrames": 400
+        },
+        {
+            "type": "assert",
+            "key": "wins",
+            "equals": 0
+        },
+        {
+            "type": "assert",
+            "key": "frog",
+            "equals": "you"
+        },
+        {
+            "type": "action",
+            "action": "kick"
+        },
+        {
+            "type": "wait",
+            "frames": 3
+        },
+        {
+            "type": "assert",
+            "key": "act",
+            "equals": "kick"
+        },
+        {
+            "type": "action",
+            "action": "kick",
+            "value": 0
+        },
+        {
+            "type": "wait",
+            "frames": 20
+        },
+        {
+            "type": "assert",
+            "key": "screen",
+            "equals": "match"
+        }
+    ]
+}
